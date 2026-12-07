@@ -1,0 +1,68 @@
+<resources>
+    <style name="TextAppearance.PetPortion.Headline" parent="TextAppearance.Material3.HeadlineLarge">
+        <item name="android:textColor">@color/ink</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:breakStrategy">balanced</item>
+    </style>
+    <style name="TextAppearance.PetPortion.Body" parent="TextAppearance.Material3.BodyLarge">
+        <item name="android:textColor">@color/neutral</item>
+    </style>
+    <style name="TextAppearance.PetPortion.Title" parent="TextAppearance.Material3.TitleMedium">
+        <item name="android:textColor">@color/ink</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+    <style name="TextAppearance.PetPortion.Caption" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:textColor">@color/neutral</item>
+    </style>
+    <style name="TextAppearance.PetPortion.Toolbar" parent="TextAppearance.Material3.TitleLarge">
+        <item name="android:textColor">@color/ink</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+    <style name="Widget.PetPortion.PrimaryButton" parent="Widget.Material3.Button">
+        <item name="android:minHeight">56dp</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="cornerRadius">28dp</item>
+    </style>
+    <style name="Widget.PetPortion.TonalButton" parent="Widget.Material3.Button.TonalButton">
+        <item name="android:minHeight">52dp</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="cornerRadius">26dp</item>
+    </style>
+    <style name="Widget.PetPortion.Card" parent="Widget.Material3.CardView.Filled">
+        <item name="cardBackgroundColor">@color/surface_container</item>
+        <item name="cardCornerRadius">28dp</item>
+        <item name="cardElevation">0dp</item>
+    </style>
+    <style name="Widget.PetPortion.IconButton" parent="">
+        <item name="android:background">?attr/selectableItemBackgroundBorderless</item>
+        <item name="android:tint">@color/primary</item>
+    </style>
+    <style name="Widget.PetPortion.PetOption" parent="Widget.Material3.Button.TonalButton">
+        <item name="android:minHeight">76dp</item>
+        <item name="android:gravity">start|center_vertical</item>
+        <item name="android:paddingStart">20dp</item>
+        <item name="android:paddingEnd">20dp</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="cornerRadius">22dp</item>
+        <item name="iconSize">28dp</item>
+        <item name="iconPadding">16dp</item>
+    </style>
+    <style name="Widget.PetPortion.QuickAction" parent="Widget.PetPortion.TonalButton">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:minWidth">0dp</item>
+        <item name="android:paddingStart">4dp</item>
+        <item name="android:paddingEnd">4dp</item>
+        <item name="android:textSize">14sp</item>
+        <item name="iconSize">18dp</item>
+        <item name="iconPadding">6dp</item>
+        <item name="iconGravity">textStart</item>
+    </style>
+</resources>

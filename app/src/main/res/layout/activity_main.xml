@@ -1,0 +1,72 @@
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/cream" android:focusableInTouchMode="true">
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar" android:layout_width="0dp" android:layout_height="wrap_content"
+        android:minHeight="64dp" android:background="@color/cream"
+        app:title="@string/app_name" app:titleTextAppearance="@style/TextAppearance.PetPortion.Toolbar"
+        
+        app:layout_constraintTop_toTopOf="parent" app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+    <ScrollView android:layout_width="0dp" android:layout_height="0dp" android:fillViewport="true"
+        app:layout_constraintTop_toBottomOf="@id/toolbar" app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent">
+        <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:paddingStart="20dp" android:paddingEnd="20dp"
+            android:paddingTop="12dp" android:paddingBottom="24dp">
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                android:orientation="vertical" app:layout_constraintWidth_max="480dp"
+                app:layout_constraintTop_toTopOf="parent" app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent">
+                <com.google.android.material.card.MaterialCardView
+                    style="@style/Widget.PetPortion.Card" android:layout_width="match_parent" android:layout_height="wrap_content" app:cardBackgroundColor="@color/primary_container">
+                    <ImageView
+                        android:layout_width="match_parent" android:layout_height="152dp"
+                        android:scaleType="fitCenter" android:src="@drawable/ic_bowl"
+                        android:importantForAccessibility="no" />
+                </com.google.android.material.card.MaterialCardView>
+                
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:textAppearance="@style/TextAppearance.PetPortion.Headline"
+                    android:layout_marginTop="28dp" android:text="@string/home_title" android:accessibilityHeading="true" />
+                
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:textAppearance="@style/TextAppearance.PetPortion.Body"
+                    android:layout_marginTop="8dp" android:text="@string/home_summary" />
+                
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/start" style="@style/Widget.PetPortion.PrimaryButton" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="24dp" android:text="@string/start"
+                    app:icon="@drawable/ic_forward" app:iconGravity="textStart" />
+                
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp" android:baselineAligned="false">
+
+                    <com.google.android.material.button.MaterialButton android:id="@+id/my_pets"
+                        style="@style/Widget.PetPortion.QuickAction" android:text="@string/my_pets"
+                        app:icon="@drawable/ic_paw" />
+
+                    <Space android:layout_width="8dp" android:layout_height="1dp" />
+
+                    <com.google.android.material.button.MaterialButton android:id="@+id/diary"
+                        style="@style/Widget.PetPortion.QuickAction" android:text="@string/diary"
+                        app:icon="@drawable/ic_diary" />
+                </LinearLayout>
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp" android:baselineAligned="false">
+
+                    <com.google.android.material.button.MaterialButton android:id="@+id/history"
+                        style="@style/Widget.PetPortion.QuickAction" android:text="@string/history"
+                        app:icon="@drawable/ic_history" />
+
+                    <Space android:layout_width="8dp" android:layout_height="1dp" />
+
+                    <com.google.android.material.button.MaterialButton android:id="@+id/reminders"
+                        style="@style/Widget.PetPortion.QuickAction" android:text="@string/reminders"
+                        app:icon="@drawable/ic_reminder_status" />
+                </LinearLayout>
+            </LinearLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </ScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,212 @@
+<resources>
+    <string name="app_name">PetPortion</string>
+    <string name="home_title">Калькулятор порций</string>
+    <string name="home_summary">Выберите питомца и укажите вес, чтобы рассчитать примерную суточную порцию.</string>
+    <string name="start">Начать расчёт</string>
+    <string name="history">История</string>
+    <string name="about">Об авторе</string>
+    <string name="back">Назад</string>
+    <string name="cat">Кошка</string>
+    <string name="dog">Собака</string>
+    <string name="hamster">Хомяк</string>
+    <string name="pets">Питомец</string>
+    <string name="pets_title">Кого кормим?</string>
+    <string name="pets_help">Выберите вид питомца.</string>
+    <string name="profile">Профиль питомца</string>
+    <string name="profile_help">Укажите породу и бренд корма для этой записи.</string>
+    <string name="breed">Порода</string>
+    <string name="brand">Бренд корма</string>
+    <string name="next">Продолжить</string>
+    <string name="unspecified_breed">Не указана / метис</string>
+    <string name="unspecified_brand">Не указан</string>
+    <string name="weight">Вес</string>
+    <string name="weight_title">Сколько весит питомец?</string>
+    <string name="weight_help">Введите вес в килограммах. Можно указать дробное число.</string>
+    <string name="weight_field">Вес питомца</string>
+    <string name="weight_unit">кг</string>
+    <string name="weight_summary">Вес: %1$s кг</string>
+    <string name="calculate">Рассчитать порцию</string>
+    <string name="invalid">Введите вес больше нуля</string>
+    <string name="result">Результат</string>
+    <string name="result_title">Суточная порция</string>
+    <string name="amount">%1$s г в день</string>
+    <string name="cat_tip">Делите на 2–3 кормления</string>
+    <string name="dog_tip">Делите на 2 кормления</string>
+    <string name="hamster_tip">Подавайте вечером</string>
+    <string name="demo">Учебный расчёт по виду и весу. Для реального кормления используйте норму на упаковке конкретного продукта и рекомендации ветеринара.</string>
+    <string name="save">Сохранить в историю</string>
+    <string name="saved">Сохранено в истории</string>
+    <string name="edit">Изменить вес</string>
+    <string name="update">Сохранить изменения</string>
+    <string name="delete">Удалить запись</string>
+    <string name="delete_question">Удалить этот расчёт из истории?</string>
+    <string name="cancel">Отмена</string>
+    <string name="history_title">История расчётов</string>
+    <string name="history_help">Нажмите на запись, чтобы посмотреть или изменить расчёт.</string>
+    <string name="history_empty">Пока нет сохранённых расчётов</string>
+    <string name="history_empty_help">Новые записи появятся здесь после сохранения результата.</string>
+    <string name="record_caption">%1$s · %2$s кг · %3$s г в день</string>
+    <string name="profile_breed">Порода: %1$s</string>
+    <string name="profile_brand">Корм: %1$s</string>
+    <string name="avatar">Аватар автора</string>
+    <string name="project_type">Индивидуальный проект</string>
+    <string name="project_title">Калькулятор дозировки корма для питомца</string>
+    <string name="course">МДК.01.03. Разработка мобильных приложений</string>
+    <string name="author_label">Проект подготовил студент</string>
+    <string name="author_name">Чудов Герман Дмитриевич, группа 403ИС-23</string>
+    <string name="supervisor_label">Руководитель проекта</string>
+    <string name="supervisor_name">Кусков Федор Витальевич</string>
+    <string-array name="cat_breeds">
+        <item>Британская короткошёрстная</item>
+        <item>Мейн-кун</item>
+        <item>Русская голубая</item>
+        <item>Сиамская</item>
+        <item>Шотландская вислоухая</item>
+        <item>Другая порода</item>
+    </string-array>
+    <string-array name="dog_breeds">
+        <item>Джек-рассел-терьер</item>
+        <item>Йоркширский терьер</item>
+        <item>Корги</item>
+        <item>Лабрадор-ретривер</item>
+        <item>Немецкая овчарка</item>
+        <item>Такса</item>
+        <item>Другая порода</item>
+    </string-array>
+    <string-array name="hamster_breeds">
+        <item>Джунгарский</item>
+        <item>Кэмпбелла</item>
+        <item>Роборовского</item>
+        <item>Сирийский</item>
+        <item>Другая разновидность</item>
+    </string-array>
+    <string-array name="cat_dog_brands">
+        <item>Royal Canin</item>
+        <item>Purina Pro Plan</item>
+        <item>Hill’s</item>
+        <item>Farmina</item>
+    </string-array>
+    <string-array name="hamster_brands">
+        <item>Versele-Laga</item>
+        <item>Vitakraft</item>
+        <item>JR Farm</item>
+        <item>Little One</item>
+    </string-array>
+    <string name="my_pets">Мои питомцы</string>
+    <string name="my_pets_help">Откройте профиль, чтобы отредактировать его или рассчитать порцию.</string>
+    <string name="my_pets_empty">Пока нет питомцев</string>
+    <string name="my_pets_empty_help">Сохраните кличку, породу и корм, чтобы использовать их в следующих расчётах.</string>
+    <string name="add_pet">Добавить питомца</string>
+    <string name="pet_summary">%1$s · %2$s · %3$s</string>
+    <string name="saved_profile_help">Сохраните кличку, породу и корм питомца.</string>
+    <string name="pet_nickname">Кличка</string>
+    <string name="name_required">Введите кличку</string>
+    <string name="save_profile">Сохранить профиль</string>
+    <string name="delete_profile">Удалить профиль</string>
+    <string name="delete_profile_question">Удалить профиль питомца?</string>
+    <string name="delete_profile_note">Записи о кормлениях останутся в дневнике.</string>
+    <string name="diary">Дневник</string>
+    <string name="diary_empty">Пока нет кормлений</string>
+    <string name="diary_empty_help">Записывайте, когда и сколько корма получил питомец.</string>
+    <string name="add_feeding">Записать кормление</string>
+    <string name="choose_feeding_pet">Выберите питомца</string>
+    <string name="no_profile_for_feeding">Сначала добавьте питомца</string>
+    <string name="feeding_pet_option">%1$s · %2$s</string>
+    <string name="feeding_summary">%1$s г · %2$s</string>
+    <string name="feeding_dialog_title">Кормление · %1$s</string>
+    <string name="feeding_grams">Сколько корма дали</string>
+    <string name="gram_unit">г</string>
+    <string name="save_item">Сохранить</string>
+    <string name="invalid_grams">Введите количество больше нуля</string>
+    <string name="feeding_in_future">Укажите время прошедшего кормления</string>
+    <string name="delete_feeding">Удалить кормление</string>
+    <string name="delete_feeding_question">Удалить это кормление?</string>
+    <string name="reminders">Напоминания</string>
+    <string name="reminder_heading">Время кормления</string>
+    <string name="reminder_help">Выберите время ежедневного уведомления. Android может доставить его с задержкой.</string>
+    <string name="reminder_enabled">Напоминать каждый день</string>
+    <string name="reminder_time">Время · %1$s</string>
+    <string name="notifications_blocked">Разрешите уведомления PetPortion в настройках устройства.</string>
+    <string name="notification_settings">Настройки уведомлений</string>
+    <string name="reminder_title">Время кормления</string>
+    <string name="reminder_body">После кормления запишите порцию в дневник PetPortion.</string>
+
+    <plurals name="today_feedings">
+        <item quantity="one">Сегодня: %d кормление</item>
+        <item quantity="few">Сегодня: %d кормления</item>
+        <item quantity="many">Сегодня: %d кормлений</item>
+        <item quantity="other">Сегодня: %d кормлений</item>
+    </plurals>
+    <string name="diary_search">Поиск по кличке</string>
+    <string name="filter_species">Фильтр по виду</string>
+    <string name="sort_entries">Сортировка</string>
+    <string name="export_diary">Экспорт дневника в CSV</string>
+    <string name="all_species">Все питомцы</string>
+    <string name="no_matching_entries">Подходящих записей нет</string>
+    <string name="try_filter">Попробуйте изменить запрос или фильтр.</string>
+    <string name="csv_header">Кличка,Вид,Граммы,Дата и время (UTC)</string>
+    <string name="export_ok">Дневник сохранён</string>
+    <string name="export_failed">Не удалось сохранить файл</string>
+    <string-array name="diary_order">
+        <item>Сначала новые</item>
+        <item>Сначала старые</item>
+        <item>По количеству корма</item>
+    </string-array>
+
+    <string name="edit_pet_photo">Фото питомца</string>
+    <string name="choose_gallery">Выбрать из галереи</string>
+    <string name="take_photo">Сделать фото</string>
+    <string name="remove_photo">Убрать фото</string>
+    <string name="photo_failed">Не удалось загрузить фото</string>
+
+    <string name="account">Аккаунт и настройки</string>
+    <string name="guest_state">Гостевой режим</string>
+    <string name="signed_in_state">Аккаунт %1$s</string>
+    <string name="account_storage">У гостя и у каждого локального аккаунта свои питомцы и записи.</string>
+    <string name="sign_in">Войти</string>
+    <string name="register">Зарегистрироваться</string>
+    <string name="forgot_password">Забыли пароль?</string>
+    <string name="continue_guest">Продолжить как гость</string>
+    <string name="switch_guest">Выйти в гостевой режим</string>
+    <string name="account_login">Логин</string>
+    <string name="account_password">Пароль</string>
+    <string name="account_new_password">Новый пароль</string>
+    <string name="account_recovery_code">Код восстановления</string>
+    <string name="new_recovery_message">Сохраните этот код для восстановления пароля. Он показывается один раз.\n\n%1$s</string>
+    <string name="account_invalid_login">От 3 до 30 символов: латинские буквы, цифры, точка, дефис или подчёркивание</string>
+    <string name="account_invalid_password">Пароль должен содержать от 8 до 128 символов</string>
+    <string name="recovery_required">Введите код восстановления</string>
+    <string name="invalid_recovery">Проверьте логин и код восстановления</string>
+    <string name="invalid_credentials">Проверьте логин и пароль</string>
+    <string name="account_exists">Этот логин уже занят на устройстве</string>
+    <string name="account_error">Не удалось выполнить операцию</string>
+    <string name="appearance">Оформление</string>
+    <string-array name="appearance_modes">
+        <item>Как в системе</item>
+        <item>Светлая тема</item>
+        <item>Тёмная тема</item>
+    </string-array>
+    <string name="cloud_title">Google и облако</string>
+    <string name="cloud_unconfigured">Сборка работает локально. Для входа через Google, синхронизации и push подключите проект Firebase по инструкции в README.</string>
+    <string name="cloud_sign_in_note">Google-аккаунт использует отдельный дневник и синхронизирует его через Firebase.</string>
+    <string name="google_sign_in">Войти через Google</string>
+    <string name="google_sign_in_failed">Не удалось войти через Google</string>
+    <string name="google_account">Google</string>
+    <string name="sync_now">Синхронизировать</string>
+    <string name="sync_conflict">Данные различаются</string>
+    <string name="sync_conflict_help">Изменения есть в обеих копиях. Выберите, какую версию сохранить.</string>
+    <string name="keep_local">На устройстве</string>
+    <string name="keep_cloud">В облаке</string>
+    <string name="replace_cloud">Заменить записи в облаке?</string>
+    <string name="replace_local">Заменить записи на устройстве?</string>
+    <string name="replace_data">Заменить</string>
+    <string name="sync_complete">Данные синхронизированы</string>
+    <string name="sync_busy">Синхронизация уже выполняется</string>
+    <string name="sync_offline">Нет связи. Записи сохранены на устройстве. После подключения приложение повторит попытку.</string>
+    <string name="sync_failed">Синхронизация прервалась. Проверьте подключение и настройку Firebase.</string>
+    <string name="push_enable">Включить push-уведомления</string>
+    <string name="push_disable">Выключить push-уведомления</string>
+    <string name="push_device_code">Токен устройства для проверки push</string>
+    <string name="push_turn_on">Сначала включите push-уведомления.</string>
+    <string name="push_unavailable">Не удалось получить токен устройства</string>
+</resources>

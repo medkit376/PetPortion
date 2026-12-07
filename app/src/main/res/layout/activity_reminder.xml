@@ -1,0 +1,50 @@
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/cream">
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar" android:layout_width="0dp" android:layout_height="wrap_content"
+        android:minHeight="64dp" android:background="@color/cream"
+        app:title="@string/reminders" app:titleTextAppearance="@style/TextAppearance.PetPortion.Toolbar"
+        app:navigationIcon="@drawable/ic_back" app:navigationIconTint="@color/primary"
+        app:navigationContentDescription="@string/back"
+        app:layout_constraintTop_toTopOf="parent" app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <ScrollView android:layout_width="0dp" android:layout_height="0dp"
+        app:layout_constraintWidth_max="520dp" app:layout_constraintTop_toBottomOf="@id/toolbar"
+        app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp">
+
+            <ImageView android:layout_width="56dp" android:layout_height="56dp"
+                android:background="@drawable/pet_badge" android:padding="16dp"
+                android:src="@drawable/ic_reminder_status" app:tint="@color/primary"
+                android:importantForAccessibility="no" />
+
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp"
+                android:accessibilityHeading="true" android:text="@string/reminder_heading"
+                android:textAppearance="@style/TextAppearance.PetPortion.Headline" />
+
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="@string/reminder_help"
+                android:textAppearance="@style/TextAppearance.PetPortion.Body" />
+
+            <com.google.android.material.materialswitch.MaterialSwitch android:id="@+id/enabled"
+                android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24dp" android:minHeight="56dp"
+                android:text="@string/reminder_enabled"
+                android:textAppearance="@style/TextAppearance.PetPortion.Title" />
+
+            <com.google.android.material.button.MaterialButton android:id="@+id/time"
+                style="@style/Widget.PetPortion.TonalButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp"
+                app:icon="@drawable/ic_history" app:iconGravity="textStart" />
+
+            <TextView android:id="@+id/blocked" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp"
+                android:text="@string/notifications_blocked" android:visibility="gone"
+                android:textAppearance="@style/TextAppearance.PetPortion.Body" />
+
+            <com.google.android.material.button.MaterialButton android:id="@+id/notification_settings"
+                style="@style/Widget.PetPortion.PrimaryButton" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="12dp" android:visibility="gone"
+                android:text="@string/notification_settings" />
+        </LinearLayout>
+    </ScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>

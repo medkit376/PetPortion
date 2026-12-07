@@ -1,0 +1,71 @@
+plugins {
+    alias(libs.plugins.android.application)
+}
+
+def firebaseConfig = file('cloud-config/google-services.json')
+def cloudBuild = providers.gradleProperty('petPortionCloud').map { it.toBoolean() }
+        .getOrElse(firebaseConfig.isFile())
+
+android {
+    namespace 'com.example.petportion'
+    compileSdk {
+        version = release(37)
+    }
+
+    defaultConfig {
+        applicationId "com.example.petportion"
+        minSdk 24
+        targetSdk 37
+        versionCode 1
+        versionName "1.0"
+
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+    }
+
+    sourceSets {
+        main {
+            java.srcDir cloudBuild ? 'src/cloud/java' : 'src/offline/java'
+            if (cloudBuild) {
+                assets.srcDir 'cloud-config'
+            }
+        }
+    }
+
+    defaultConfig {
+        manifestPlaceholders = [cloudMessagingEnabled: cloudBuild]
+    }
+
+    buildFeatures {
+        viewBinding true
+    }
+
+    buildTypes {
+        release {
+            optimization {
+                enable false
+            }
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_11
+        targetCompatibility JavaVersion.VERSION_11
+    }
+}
+
+dependencies {
+    if (cloudBuild) {
+        implementation 'com.google.firebase:firebase-auth:25.0.0'
+        implementation 'com.google.firebase:firebase-database:22.0.1'
+        implementation 'com.google.firebase:firebase-messaging:25.0.2'
+        implementation 'androidx.credentials:credentials:1.3.0'
+        implementation 'androidx.credentials:credentials-play-services-auth:1.3.0'
+        implementation 'com.google.android.libraries.identity.googleid:googleid:1.1.1'
+    }
+    implementation libs.activity.ktx
+    implementation libs.appcompat
+    implementation libs.constraintlayout
+    implementation libs.material
+    testImplementation libs.junit
+    androidTestImplementation libs.espresso.core
+    androidTestImplementation libs.ext.junit
+}

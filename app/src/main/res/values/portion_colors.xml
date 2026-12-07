@@ -1,0 +1,19 @@
+<resources>
+    <color name="cream">#FAF9FF</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_container">#F0EDF9</color>
+    <color name="ink">#211D35</color>
+    <color name="neutral">#504B64</color>
+    <color name="outline">#DAD5E5</color>
+    <color name="field_outline">#716A85</color>
+    <color name="primary">#4D4294</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="primary_container">#E8E1FF</color>
+    <color name="on_primary_container">#2C205F</color>
+    <color name="cat">#713D28</color>
+    <color name="cat_soft">#FFE7DB</color>
+    <color name="dog">#2C557E</color>
+    <color name="dog_soft">#DFEDFF</color>
+    <color name="hamster">#7F3B64</color>
+    <color name="hamster_soft">#FCE4F3</color>
+</resources>
